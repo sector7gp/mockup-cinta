@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinta Tetris — Mockup Instalación</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <header class="header">
+      <h1>Cinta Tetris</h1>
+      <p class="subtitle">Mockup de instalación interactiva · Pantalla 48" · Cinta 3 carriles</p>
+    </header>
+
+    <main class="stage">
+      <canvas id="canvas" aria-label="Vista de la instalación"></canvas>
+    </main>
+
+    <aside class="panel">
+      <section class="panel-block">
+        <h2>Próximo objeto</h2>
+        <canvas id="preview" width="120" height="120"></canvas>
+        <p class="piece-name" id="pieceName">—</p>
+      </section>
+
+      <section class="panel-block">
+        <h2>Colocar en cinta</h2>
+        <div class="lane-buttons">
+          <button class="lane-btn" data-lane="0">Carril 1</button>
+          <button class="lane-btn" data-lane="1">Carril 2</button>
+          <button class="lane-btn" data-lane="2">Carril 3</button>
+        </div>
+        <button class="btn-secondary" id="nextPiece">Siguiente pieza</button>
+      </section>
+
+      <section class="panel-block">
+        <h2>Simulación</h2>
+        <button class="btn-primary" id="toggleRun">▶ Iniciar cinta</button>
+        <label class="slider-row">
+          <span>Velocidad</span>
+          <input type="range" id="speed" min="1" max="10" value="3">
+        </label>
+      </section>
+
+      <section class="panel-block stats">
+        <div><span>Estado</span><strong id="statStatus">Jugando</strong></div>
+        <div><span>Piezas en cinta</span><strong id="statBelt">0</strong></div>
+        <div><span>Piezas en pantalla</span><strong id="statScreen">0</strong></div>
+        <div><span>Líneas completas</span><strong id="statLines">0</strong></div>
+      </section>
+
+      <section class="panel-block">
+        <button class="btn-secondary" id="resetGame" hidden>↺ Reiniciar</button>
+      </section>
+
+      <section class="panel-block legend">
+        <p>Bloques 3×3 iguales en distintos colores. Si alguna columna toca el borde inferior de la pantalla, pierdes y todo se desmorona.</p>
+      </section>
+    </aside>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

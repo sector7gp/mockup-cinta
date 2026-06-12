@@ -1,0 +1,15 @@
+{
+  "name": "mockup-cinta-tetris",
+  "version": "1.0.0",
+  "description": "Mockup interactivo: cinta transportadora + pantalla Tetris invertido",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["tetris", "installation", "mockup"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
